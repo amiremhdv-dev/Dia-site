@@ -7,6 +7,11 @@
         body {
             text-align: center;
             background-color: pink;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            min-height: 100vh;
+            align-items: center;
         }
         button{
             width: 220px;
@@ -74,16 +79,25 @@
 
 
         }
+
+        .buttons {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            gap: 15px;
+        }
     </style>
 </head>
 <body>
     
     <h1>سلام پیشی </h1>
     <p class="soal">خوشگل ترین دختر دنیا کیه؟</p>
+
+    <div class="buttons">
     <button id="yes"> من</button>
-    
     <button id="no">همه دخترا خوشگلن</button>
-    
+    </div>
+
     <div id="popup">
     <button id="close">x</button>
     <h2> آفرین</h2>
