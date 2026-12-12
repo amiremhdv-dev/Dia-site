@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>site Dia</title>
+    <style>
+
+        body {
+            text-align: center;
+            background-color: pink;
+        }
+        button{
+            width: 220px;
+            height: 55px;
+            display: inline-block;
+            background-color: white;
+            color: black;
+            font-size: 20px;
+            padding: 12px 25px;
+            border: 2px solid black;
+            border-radius: 15px;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+        }
+        button:hover{
+            background-color: deeppink;
+            color: white;
+            cursor: pointer;
+        }
+        .soal {
+            font-size: 32px;
+            font-weight: bold;
+            color: black;
+            letter-spacing: 1px;
+            text-shadow: 1px 2px 3px gray;
+
+        }
+
+        #popup{
+            display: none;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50% , -50%);
+            height: 300px;
+            width: 420px;
+            padding: 40px;
+            background-color: white;
+            border-radius: 18px;
+            box-shadow: 0 8px 30px gray;
+            z-index: 1000;
+
+        }
+
+        #popup p{
+            font-size: 26px;
+            
+        }
+
+        #close{
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            width: 30px;
+            height: 30px;
+            padding: 0;
+            border: none;
+            background: transparent;
+            color: black;
+            font-size: 24px;
+            cursor: pointer;
+
+
+        }
+    </style>
+</head>
+<body>
+    
+    <h1>سلام پیشی </h1>
+    <p class="soal">خوشگل ترین دختر دنیا کیه؟</p>
+    <button id="yes"> من</button>
+    
+    <button id="no">همه دخترا خوشگلن</button>
+    
+    <div id="popup">
+    <button id="close">x</button>
+    <h2> آفرین</h2>
+    <p>تو خوشگلترین دختر دنیایی :)</p>
+
+
+    </div>
+
+
+    <script>
+    let yesButton = document.getElementById("yes");
+    let noButton = document.getElementById("no");
+    let size = 1;
+    let popup = document.getElementById("popup");
+    let closebutton = document.getElementById("close");
+
+    yesButton.addEventListener("click", function(){
+        popup.style.display = "block";
+    })
+
+    noButton.addEventListener("click", function(){
+        size = size + 0.2;
+        yesButton.style.transform = "scale("+ size +")";
+    })
+    closebutton.addEventListener("click" , function(){
+        popup.style.display = "none";
+        size = 1;
+        yesButton.style.transform = "scale(1)";
+    })
+    
+    
+
+    
+
+
+    </script>
+</body>
+</html>
